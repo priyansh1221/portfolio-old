@@ -34,6 +34,12 @@ nav.scrolled{border-color:var(--line)}
 .btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
 @media(max-width:760px){.links a:not(.btn){display:none}}
 
+.me{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.me img{width:52px;height:52px;border-radius:14px;object-fit:cover;object-position:50% 15%;border:1px solid var(--line);background:#9b958c}
+.me b{display:block;font-size:15px;font-weight:600}
+.me span{font-size:13.5px;color:var(--ink3)}
+.contact{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.contact img{width:112px;height:112px;border-radius:24px;object-fit:cover;object-position:50% 15%;border:1px solid var(--line);background:#9b958c}
 /* hero */
 .hero{padding-top:56px;padding-bottom:24px}
 .hero h1{font-size:clamp(40px,6.2vw,72px);line-height:1.02;letter-spacing:-1.8px;font-weight:500;max-width:15ch}
@@ -132,6 +138,7 @@ footer small{display:block;margin-top:40px;color:var(--ink3);font-size:13px}
 </div></nav>
 
 <header class="wrap hero" id="top">
+  <div class="me"><img src="https://avatars.githubusercontent.com/u/92454642?s=240&v=4" alt="Priyansh Patel" width="52" height="52"><div><b>Founder &amp; Engineer, 3D Miniature Studio</b><span>Surat, India · open to physical AI and applied ML roles</span></div></div>
   <h1>AI that has to work on <em>physical things.</em></h1>
   <p class="lede">I'm an AI engineer in Surat, India. I run 3D Miniature Studio, a small fabrication and physical-AI lab that turns customer photos into printed, hand-painted objects and builds its own mesh, optics and sensor tooling. On contract, I build training environments and evaluations for frontier AI models.</p>
   <div class="cta">
@@ -325,7 +332,7 @@ footer small{display:block;margin-top:40px;color:var(--ink3);font-size:13px}
 </div></section>
 
 <footer><div class="wrap">
-  <h2>Hiring for physical AI, robotics or applied ML? <em>Let's talk.</em></h2>
+  <div class="contact"><img src="https://avatars.githubusercontent.com/u/92454642?s=240&v=4" alt="Priyansh Patel" loading="lazy" width="112" height="112"><h2 style="flex:1;min-width:260px">Hiring for physical AI, robotics or applied ML? <em>Let's talk.</em></h2></div>
   <div class="cta">
     <a class="btn dark" href="mailto:1.priyannsh@gmail.com">1.priyannsh@gmail.com</a>
     <a class="btn" href="https://www.linkedin.com/in/priyansh-1221/">LinkedIn</a>
